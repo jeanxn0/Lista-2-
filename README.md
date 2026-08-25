@@ -1,18 +1,29 @@
-## Getting Started
+# 📋 Lista 2 — Exercícios de Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+> Entrega acadêmica com exercícios para praticar lógica de programação e estruturas de dados em Java.
 
-## Folder Structure
+## 📦 Conteúdo
 
-The workspace contains two folders by default, where:
+Os arquivos da lista estão disponíveis em `Lista2-main (2).zip`.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## ▶️ Como acessar
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+1. Baixe o arquivo `.zip`.
+2. Extraia o conteúdo.
+3. Abra a pasta extraída no VS Code, IntelliJ IDEA ou outra IDE Java.
+4. Localize e execute a classe principal.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 🛠️ Tecnologia
 
-## Dependency Management
+- Java
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 💡 Próximas melhorias
+
+- Publicar os arquivos Java diretamente no repositório
+- Descrever cada exercício
+- Adicionar exemplos de entrada e saída
+- Renomear o arquivo compactado de forma mais simples
+
+## 👤 Autor
+
+Desenvolvido por [Jean Carlos Santos](https://github.com/jeanxn0).
